@@ -23,6 +23,8 @@ There is one learner path. `docs/` and `instructions/` lead to the same guide.
 - **Environment organizers:** Use the [setup guide](setup/README.md) for cloud resources, identity, access, workspace preparation, controller/provider/function installation, shared gateway, native UI startup, and teardown. For Skillable, [build and pre-stage the lab bundle](setup/README.md#build-and-pre-stage-the-lab-bundle) before snapshotting the VM. Provision Terraform from `C:\terraform` before class, then use the [WSL learner setup](setup/README.md#skillable-lab-setup) with `make setup` from the bundle (`make machine-setup` from a Git checkout). Source assets live in `src/`. Stop at the installation checkpoint: render `environment.yaml`, but leave provider configuration, delivery permissions, applying EnvironmentConfig, and root watches to Module 2.
 - **Speakers:** The [deck specification](instructor/PREL37-speaker-deck.md) describes slide content and delivery cues; the [design system](instructor/PREL37-design-system.md) describes visual rules. The presentation file is built on the official Ignite template from the deck specification and is maintained outside this repository.
 
+📚 A [PDF version of the instructor presentation](instructor/PREL37_Ignite2026_Platform_Engineering_on_AKS.pdf) is also available in this repository.
+
 ### 🚀 Getting started
 
 #### In a guided session
